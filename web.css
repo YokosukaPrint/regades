@@ -122,7 +122,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.reveal{opacity:1;transform:none}}
 
 /* SEO追加セクション */
-.hero h1 .kw{display:block;font-size:clamp(12px,1.4vw,15px);font-weight:400;letter-spacing:.18em;color:#C9D2E6;margin-bottom:14px;-webkit-text-fill-color:#C9D2E6}
+.hero h1 .kw{display:block;font-size:clamp(12px,1.4vw,15px);font-weight:400;letter-spacing:.18em;color:#C9D2E6;line-height:1.6;text-wrap:balance;margin-bottom:14px;-webkit-text-fill-color:#C9D2E6}
+@media(max-width:620px){.hero h1 .kw{letter-spacing:.06em}}
 .card .more{display:inline-block;margin-top:16px;font-size:12px;color:var(--acc);letter-spacing:.08em}
 .cases{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:56px}
 @media(max-width:900px){.cases{grid-template-columns:1fr}}

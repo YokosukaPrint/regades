@@ -18,7 +18,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.regades.com/#org", "name": "REGADES", "alternateName": "レガデス", "url": "https://www.regades.com/", "logo": "https://www.regades.com/favicon.svg", "slogan": "Plan it. Make it. Print it.", "email": "regades.1998.070209@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "横須賀市", "addressRegion": "神奈川県", "addressCountry": "JP"}, "sameAs": ["https://www.instagram.com/regades_official/", "https://yokosukaprint.jp/", "https://www.instagram.com/print_yokosuka_jp/"], "subOrganization": [{"@type": "Organization", "name": "YOKOSUKA PRINT", "url": "https://yokosukaprint.jp/"}], "brand": [{"@type": "Brand", "name": "REGADES"}, {"@type": "Brand", "name": "FLOW"}], "knowsAbout": ["ロゴ・グラフィックデザイン", "オリジナルアパレル企画", "Tシャツプリント", "ウェルネスウェア", "ホームページ制作", "モバイルオーダーシステム"]}, {"@type": "WebSite", "@id": "https://www.regades.com/#site", "url": "https://www.regades.com/", "name": "REGADES", "inLanguage": "ja", "publisher": {"@id": "https://www.regades.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.regades.com/#org", "name": "REGADES", "alternateName": "レガデス", "url": "https://www.regades.com/", "logo": "https://www.regades.com/favicon.svg", "slogan": "Plan it. Make it. Print it.", "email": "regades.1998.070209@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "横須賀市", "addressRegion": "神奈川県", "addressCountry": "JP"}, "sameAs": ["https://www.instagram.com/regades_official/", "https://yokosukaprint.jp/", "https://www.instagram.com/print_yokosuka_jp/"], "subOrganization": [{"@type": "Organization", "name": "YOKOSUKA PRINT", "url": "https://yokosukaprint.jp/"}, {"@type": "Organization", "name": "ORDER'S UNI", "url": "https://ordersuni.com/"}, {"@type": "Organization", "name": "INK & KANJI", "url": "https://inkandkanji.com/"}], "brand": [{"@type": "Brand", "name": "REGADES"}, {"@type": "Brand", "name": "FLOW"}], "knowsAbout": ["ロゴ・グラフィックデザイン", "オリジナルアパレル企画", "Tシャツプリント", "ウェルネスウェア", "ホームページ制作", "モバイルオーダーシステム"]}, {"@type": "WebSite", "@id": "https://www.regades.com/#site", "url": "https://www.regades.com/", "name": "REGADES", "inLanguage": "ja", "publisher": {"@id": "https://www.regades.com/#org"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
@@ -34,12 +34,15 @@
 <header class="site-head">
   <div class="wrap">
     <a class="logo" href="./"><span class="bars"><i class="k"></i><i class="c"></i><i class="m"></i><i class="y"></i></span>REGADES</a>
-    <nav class="nav">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">MENU</button>
+    <nav class="nav" id="nav">
       <a href="shop.html">SHOP</a>
       <a href="#regades">01 REGADES</a>
       <a href="#print">02 PRINT</a>
       <a href="flow.html">03 FLOW</a>
       <a href="web.html">04 WEB</a>
+      <a href="#uni">05 UNI</a>
+      <a href="#ink">06 INK</a>
       <a href="#contact">CONTACT</a>
     </nav>
   </div>
@@ -52,7 +55,7 @@
       <div class="eyebrow">REGADES — Yokosuka, Kanagawa</div>
       <h1>Plan it. Make it.<br>Print it.</h1>
       <div class="jp">考える、つくる、刷る。</div>
-      <p class="lead">REGADES（レガデス）は、横須賀を拠点にした小さなスタジオです。アイデアを形にするところから、ウェアに刷るところ、売る場所をつくるところまで。4つの事業で、ひとつの「つくる」をまるごと引き受けます。</p>
+      <p class="lead">REGADES（レガデス）は、横須賀を拠点にした小さなスタジオです。アイデアを形にするところから、ウェアに刷るところ、売る場所をつくるところまで。6つの事業で、ひとつの「つくる」をまるごと引き受けます。</p>
     </div>
   </section>
 
@@ -64,6 +67,8 @@
         <li><a href="#print"><span class="no">02</span><span class="name">YOKOSUKA PRINT</span><span class="dots"></span><span class="desc">ウェアのプリント</span><span class="sw c"></span></a></li>
         <li><a href="flow.html"><span class="no">03</span><span class="name">FLOW</span><span class="dots"></span><span class="desc">ウェルネスウェア</span><span class="sw m"></span></a></li>
         <li><a href="web.html"><span class="no">04</span><span class="name">WEB</span><span class="dots"></span><span class="desc">サイト制作</span><span class="sw y"></span></a></li>
+        <li><a href="#uni"><span class="no">05</span><span class="name">ORDER'S UNI</span><span class="dots"></span><span class="desc">チームユニフォーム</span><span class="sw c-uni"></span></a></li>
+        <li><a href="#ink"><span class="no">06</span><span class="name">INK &amp; KANJI</span><span class="dots"></span><span class="desc">漢字と和彫のウェア</span><span class="sw c-ink"></span></a></li>
       </ul>
     </div>
   </section>
@@ -147,6 +152,41 @@
     </div>
   </section>
 
+  <section class="biz" id="uni">
+    <div class="wrap">
+      <div class="biz-head">
+        <div>
+          <div class="biz-tag"><i class="c-uni"></i>05 — TEAM</div>
+          <h2>ORDER'S<br>UNI</h2>
+          <div class="sub">チームユニフォーム</div>
+        </div>
+        <div class="body">
+          <p>昇華プリントのフルオーダーユニフォーム。柄・色・番号・名前を、画面の3Dで回して確かめながら作れます。</p>
+          <p>1枚から注文でき、番号・名前・デザイン・送料まで料金に含まれています。</p>
+          <a class="btn" href="https://ordersuni.com/">ordersuni.com で作る →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="biz" id="ink">
+    <div class="wrap">
+      <div class="biz-head">
+        <div>
+          <div class="biz-tag"><i class="c-ink"></i>06 — KANJI</div>
+          <h2>INK &amp;<br>KANJI</h2>
+          <div class="sub">漢字と和彫のウェア</div>
+        </div>
+        <div class="body">
+          <p>名前を漢字の当て字にして、和彫風の絵と一緒に背中へ。Tシャツ・ロングTシャツ・パーカー・トートバッグを、画面で見ながらデザインできます。</p>
+          <p>海外の方へのおみやげや贈り物にも。サイトは英語で、お届けは日本国内です。</p>
+          <a class="btn" href="https://inkandkanji.com/">inkandkanji.com でデザインする →</a>
+          <p lang="en" style="margin-top:22px;font-size:13.5px">Your name in kanji, worn on your back. Made to order in Japan. Ships within Japan only.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="about" id="about">
     <div class="wrap">
       <div class="eyebrow">About</div>
@@ -154,7 +194,7 @@
       <dl>
         <dt>NAME</dt><dd>REGADES（レガデス）</dd>
         <dt>LOCATION</dt><dd>神奈川県横須賀市</dd>
-        <dt>WORKS</dt><dd>企画・デザイン／ウェアのプリント（YOKOSUKA PRINT）／ウェルネスウェア（FLOW）／サイト・システム制作</dd>
+        <dt>WORKS</dt><dd>企画・デザイン／ウェアのプリント（YOKOSUKA PRINT）／ウェルネスウェア（FLOW）／サイト・システム制作／チームユニフォーム（ORDER'S UNI）／漢字と和彫のウェア（INK &amp; KANJI）</dd>
         <dt>MAIL</dt><dd><a href="mailto:regades.1998.070209@gmail.com">regades.1998.070209@gmail.com</a>（REGADES・FLOW・WEB）<br><a href="mailto:yokosukaprint@gmail.com">yokosukaprint@gmail.com</a>（プリントのご相談）</dd>
         <dt>INSTAGRAM</dt><dd><a href="https://www.instagram.com/regades_official/" target="_blank" rel="noopener">@regades_official</a>（REGADES）<br><a href="https://www.instagram.com/print_yokosuka_jp/" target="_blank" rel="noopener">@print_yokosuka_jp</a>（YOKOSUKA PRINT）</dd>
       </dl>
@@ -178,10 +218,18 @@
 <footer class="site-foot">
   <div class="wrap">
     <span>© REGADES — Yokosuka, Kanagawa</span>
-    <span><a href="https://yokosukaprint.jp/">YOKOSUKA PRINT ↗</a>&nbsp;&nbsp;<a href="https://yokosukaprint.jp/en/">ENGLISH ↗</a>&nbsp;&nbsp;<a href="shop.html">SHOP</a>&nbsp;&nbsp;<a href="flow.html">FLOW</a>&nbsp;&nbsp;<a href="web.html">WEB</a></span>
+    <span><a href="https://yokosukaprint.jp/">YOKOSUKA PRINT ↗</a>&nbsp;&nbsp;<a href="https://yokosukaprint.jp/en/">ENGLISH ↗</a>&nbsp;&nbsp;<a href="shop.html">SHOP</a>&nbsp;&nbsp;<a href="flow.html">FLOW</a>&nbsp;&nbsp;<a href="web.html">WEB</a>&nbsp;&nbsp;<a href="https://ordersuni.com/">ORDER'S UNI ↗</a>&nbsp;&nbsp;<a href="https://inkandkanji.com/">INK &amp; KANJI ↗</a></span>
     <span class="cmyk"><i class="k"></i><i class="c"></i><i class="m"></i><i class="y"></i></span>
   </div>
 </footer>
+<script>
+/* スマホ用メニューの開け閉め */
+(function(){const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+  function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'CLOSE':'MENU';}
+  b.addEventListener('click',()=>set(!n.classList.contains('open')));
+  n.addEventListener('click',e=>{if(e.target.closest('a'))set(false);});
+  addEventListener('keydown',e=>{if(e.key==='Escape')set(false);});})();
+</script>
 <script>
 /* ページを開いたら必ず一番上から表示する（#付きのリンクで来たときだけその場所へ） */
 (function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
